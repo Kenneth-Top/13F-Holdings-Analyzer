@@ -1,0 +1,10 @@
+ticker,issuer,portfolio_pct,shares,value,reported_price,activity
+IBKR,Interactive Brokers Group Inc.,33.56,1030740,88046000.0,85.42,
+GOOG,Alphabet Inc. CL C,15.35,118161,40262000.0,340.74,
+GIL,Gildan Activewear Inc.,11.08,681689,29060000.0,42.63,
+TDG,TransDigm Group Inc.,9.97,24170,26166000.0,1082.58,
+MLM,Martin Marietta,8.4,45950,22047000.0,479.8,Buy
+GWRE,Guidewire Software Inc.,6.7,123183,17563000.0,142.58,Reduce 22.37%
+MCO,Moody's Corp.,5.89,34000,15440000.0,454.12,
+SGU,Star Gas Partners LP,5.38,1099239,14114000.0,12.84,
+LEN,Lennar Corp.,3.67,118000,9628000.0,81.59,

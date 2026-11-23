@@ -1,0 +1,19 @@
+ticker,issuer,portfolio_pct,shares,value,reported_price,activity
+ALC,Alcon Inc.,17.68,8621232,557702000.0,64.69,Reduce 10.97%
+SUNB,Sunbelt Rentals Holdings Inc,15.81,6813015,498781000.0,73.21,Add 12.15%
+RACE,Ferrari NV,9.25,742918,291813000.0,392.79,Reduce 16.18%
+MSFT,Microsoft Corp.,8.44,518837,266111000.0,512.9,Reduce 17.41%
+V,Visa Inc.,7.99,701579,252098000.0,359.33,Reduce 28.78%
+AMZN,Amazon.com Inc.,7.48,947159,235985000.0,249.15,Reduce 17.05%
+GE,GE Aerospace,5.89,594520,185663000.0,312.29,Reduce 22.93%
+ICE,Intercontinental Exchange Inc.,5.19,1077679,163840000.0,152.03,Add 7.39%
+MCO,Moody's Corp.,5.03,349375,158662000.0,454.13,Reduce 18.36%
+APD,Air Products & Chemicals,4.31,488388,135884000.0,278.23,Reduce 11.74%
+WMB,Williams Cos.,3.4,1578015,107258000.0,67.97,Add 6.18%
+MA,Mastercard Inc.,3.23,184697,101855000.0,551.47,Reduce 2.76%
+CSL,Carlisle Companies,1.95,190737,61450000.0,322.17,Reduce 0.35%
+FICO,Fair Isaac Corp.,1.62,86324,51144000.0,592.47,Reduce 16.69%
+SLB,Schlumberger Ltd.,1.2,779659,37985000.0,48.72,Buy
+WAT,Waters Corp.,0.8,57588,25304000.0,439.4,Reduce 71.68%
+EFX,Equifax Inc.,0.67,154961,21267000.0,137.24,Add 15.26%
+CPRT,Copart Inc.,0.06,74421,2030000.0,27.28,Reduce 88.67%

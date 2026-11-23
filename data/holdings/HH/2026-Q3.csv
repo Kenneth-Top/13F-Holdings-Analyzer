@@ -1,0 +1,17 @@
+ticker,issuer,portfolio_pct,shares,value,reported_price,activity
+AAPL,Apple Inc.,41.07,21202403,7060824000.0,333.02,Reduce 21.76%
+BRK.B,Berkshire Hathaway CL B,24.21,8356796,4161267000.0,497.95,Reduce 9.46%
+PDD,Pinduoduo Inc.,12.69,27990859,2181608000.0,77.94,Add 11.86%
+TSLA,Tesla Inc.,8.42,4080000,1447625000.0,354.81,Add 20.70%
+OXY,Occidental Petroleum,3.3,10261500,567666000.0,55.32,
+NVDA,NVIDIA Corp.,3.08,2319475,529722000.0,228.38,Reduce 63.07%
+GOOG,Alphabet Inc. CL C,2.28,1151700,392430000.0,340.74,Reduce 41.50%
+MSFT,Microsoft Corp.,2.07,694100,356004000.0,512.9,Reduce 7.96%
+DIS,Walt Disney Co.,1.04,1706600,179022000.0,104.9,
+UNH,United Health Group Inc.,0.85,399600,146685000.0,367.08,
+CRDO,Credo Technology Group Holdi,0.68,601300,117127000.0,194.79,Reduce 14.25%
+SPCX,Space Exploration Technologies Corp.,0.18,199900,30157000.0,150.86,Buy
+PLTR,Palantir Technologies Inc.,0.07,60000,11223000.0,187.05,
+SNPS,Synopsys Inc.,0.03,10000,4349000.0,434.9,
+SNOW,Snowflake Inc.,0.02,10000,3396000.0,339.6,
+TEM,Tempus Ai Inc,0.01,20000,1638000.0,81.9,

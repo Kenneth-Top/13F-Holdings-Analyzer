@@ -1,0 +1,43 @@
+ticker,issuer,portfolio_pct,shares,value,reported_price,activity
+ICLR,ICON plc,11.16,2836749,482219000.0,169.99,Reduce 10.04%
+SNX,SYNNEX Corp.,10.09,1696727,435804000.0,256.85,Add 17.70%
+OMF,OneMain Holdings,9.64,7523755,416741000.0,55.39,Reduce 0.81%
+AN,AutoNation Inc.,7.02,1926427,303297000.0,157.44,Add 26.40%
+SLM,SLM Corp.,6.94,13259286,300058000.0,22.63,Reduce 0.91%
+AJG,Arthur J. Gallagher & Co.,6.71,1270696,289858000.0,228.11,Reduce 1.11%
+INTU,Intuit Inc.,6.49,1017912,280649000.0,275.71,Buy
+PRI,Primerica Inc.,5.4,857179,233487000.0,272.39,Reduce 1.00%
+ELV,Elevance Health Inc.,5.21,579472,225310000.0,388.82,Reduce 40.68%
+RYAAY,Ryanair Holdings PLC,4.99,3918374,215550000.0,55.01,Reduce 1.02%
+COO,Cooper Cos Inc,4.94,3776459,213483000.0,56.53,Buy
+BLDR,Builders FirstSource Inc.,4.0,3031021,172799000.0,57.01,Add 29.50%
+MPLX,MPLX LP,4.0,3070137,172910000.0,56.32,Reduce 3.47%
+DHI,D.R. Horton,3.7,1170932,160008000.0,136.65,Add 71.07%
+MRP,Millrose Properties,3.54,5885663,152851000.0,25.97,Reduce 2.41%
+FNF,Fidelity National Financial Inc.,3.45,3860338,149202000.0,38.65,Add 12.00%
+LEN,Lennar Corp.,1.22,646040,52710000.0,81.59,Reduce 72.78%
+AM,Antero Midstream Corp.,0.85,1813231,36555000.0,20.16,Reduce 0.57%
+GOOGL,Alphabet Inc.,0.16,20258,6970000.0,344.06,
+MSFT,Microsoft Corp.,0.06,4785,2454000.0,512.85,Add 11.93%
+HCA,HCA Healthcare Inc.,0.05,4666,1991000.0,426.7,Reduce 3.46%
+AMZN,Amazon.com Inc.,0.04,6250,1557000.0,249.12,Add 135.85%
+JPM,JPMorgan Chase & Co.,0.04,5643,1867000.0,330.85,
+META,Meta Platforms Inc.,0.04,2508,1819000.0,725.28,Add 572.39%
+SUNB,Sunbelt Rentals Holdings Inc,0.04,23762,1740000.0,73.23,
+GOOG,Alphabet Inc. CL C,0.03,3790,1291000.0,340.63,
+SGI,Somnigroup International Inc.,0.03,22500,1397000.0,62.09,Buy
+BAC,Bank of America Corp.,0.02,14532,791000.0,54.43,
+CMCSA,Comcast Corp.,0.02,31094,677000.0,21.77,
+ADI,Analog Devices,0.01,612,243000.0,397.06,
+AMAT,Applied Materials,0.01,961,491000.0,510.93,
+FIGR,Figure Technology Solut Cl A,0.01,19000,548000.0,28.84,Buy
+HD,Home Depot,0.01,1350,384000.0,284.44,Buy
+MA,Mastercard Inc.,0.01,1067,588000.0,551.08,Reduce 8.96%
+MAR,Marriott Int'l.,0.01,1194,425000.0,355.95,
+PDD,Pinduoduo Inc.,0.01,5500,429000.0,78.0,Buy
+PGR,Progressive Corp.,0.01,1789,371000.0,207.38,
+SHW,Sherwin-Williams,0.01,1350,436000.0,322.96,Buy
+SPGI,S&P Global Inc.,0.01,1261,497000.0,394.13,Reduce 9.99%
+TXN,Texas Instruments,0.01,1010,283000.0,280.2,
+V,Visa Inc.,0.01,618,222000.0,359.22,
+MCO,Moody's Corp.,0.0,471,214000.0,454.35,

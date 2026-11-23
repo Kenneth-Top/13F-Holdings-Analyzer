@@ -1,0 +1,35 @@
+ticker,issuer,portfolio_pct,shares,value,reported_price,activity
+META,Meta Platforms Inc.,10.66,655000,474993000.0,725.18,Buy
+UNM,Unum Group,9.84,5000000,438650000.0,87.73,Buy
+NVDA,NVIDIA Corp.,7.69,1500000,342570000.0,228.38,Buy
+CRH,CRH plc,5.28,2840000,235152000.0,82.8,Add 29.38%
+XYZ,Block Inc.,5.25,3180000,233825000.0,73.53,Add 24.27%
+MSFT,Microsoft Corp.,5.18,450000,230805000.0,512.9,Buy
+FLEX,Flex Ltd.,4.94,2000000,219980000.0,109.99,Add 94.17%
+COF,Capital One Financial,4.81,1110000,214308000.0,193.07,Add 34.55%
+KEYS,Keysight Technologies Inc.,4.66,570000,207503000.0,364.04,Reduce 2.56%
+LYV,Live Nation Inc.,4.54,1195000,202314000.0,169.3,Add 5.29%
+APG,APi Group Corp.,4.28,4935000,190491000.0,38.6,Add 72.25%
+TSM,Taiwan Semiconductor S.A.,4.1,400000,182476000.0,456.19,Reduce 13.04%
+SPCX,Space Exploration Technologies Corp.,3.32,980415,147905000.0,150.86,Add 443.42%
+TDS,Telephone & Data Systems,3.27,4300000,145856000.0,33.92,Reduce 31.47%
+FWONK,Liberty Media Corp Formula One Series C,3.03,1460000,134904000.0,92.4,Buy
+ARES,Ares Management LP,3.02,1160000,134757000.0,116.17,Add 209.33%
+CASY,Casey's Gen'l Stores,2.53,185000,112565000.0,608.46,Buy
+SGI,Somnigroup International Inc.,2.51,1800000,111798000.0,62.11,Reduce 29.98%
+BAC,Bank of America Corp.,2.44,2000000,108860000.0,54.43,Buy
+MTZ,MasTec Inc.,2.42,505000,107878000.0,213.62,Add 74.14%
+HUT,Hut 8 Corp,2.37,1224500,105429000.0,86.1,Reduce 6.88%
+GOOGL,Alphabet Inc.,1.35,175000,60214000.0,344.08,Reduce 82.93%
+PFGC,Performance Food Group,0.97,473252,43307000.0,91.51,Reduce 29.89%
+SRTA,Strata Critical Medical Inc.,0.57,5000000,25550000.0,5.11,
+RIOT,Riot Blockchain Inc.,0.42,921923,18577000.0,20.15,Buy
+ECHO,EchoStar Corp.,0.2,100000,8941000.0,89.41,Buy
+AUR,Aurora Innovation Inc.,0.13,1032463,5720000.0,5.54,
+SPRY,Ars Pharmaceuticals Inc,0.1,1000000,4310000.0,4.31,
+HTZWW,Hertz Global Hldgs Inc. WTS,0.07,3329615,2897000.0,0.87,Reduce 16.13%
+BLCO,Bausch + Lomb Corp,0.03,85000,1445000.0,17.0,
+FLYX,Flyexclusive Inc,0.03,1022000,1247000.0,1.22,
+WOLF,Wolfspeed Inc.,0.01,10000,281000.0,28.1,
+AUROW,OLD- Aurora Innovation Inc. WTS,0.0,1835000,57000.0,0.03,
+FLYX.WS,Eg Acquisition Corp A  WTS28,0.0,367499,55000.0,0.15,

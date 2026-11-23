@@ -1,0 +1,52 @@
+ticker,issuer,portfolio_pct,shares,value,reported_price,activity
+BRK.B,Berkshire Hathaway CL B,15.55,277870,138365000.0,497.95,Add 1.73%
+BRK.A,Berkshire Hathaway CL A,10.08,120,89641000.0,747008.33,
+DG,Dollar General,8.51,632824,75673000.0,119.58,Reduce 4.88%
+ALK,Alaska Air Group,7.96,1828941,70780000.0,38.7,Add 1.97%
+DLTR,Dollar Tree Inc.,6.73,525063,59868000.0,114.02,Reduce 0.95%
+OLN,Olin Corp.,6.55,3757328,58239000.0,15.5,Add 74.45%
+DECK,Deckers Outdoor,6.34,721729,56396000.0,78.14,Add 7.69%
+BLDR,Builders FirstSource Inc.,5.54,863774,49244000.0,57.01,Add 55.99%
+NEM,Newmont Corp.,5.37,414067,47758000.0,115.34,Reduce 7.41%
+KGC,Kinross Gold Corp.,3.79,1399244,33694000.0,24.08,Reduce 9.67%
+ONON,On Holding AG,2.53,760465,22517000.0,29.61,Buy
+CTSH,Cognizant Technology Solutions,2.52,389628,22380000.0,57.44,Add 3.08%
+PAYX,Paychex Inc.,2.39,215660,21243000.0,98.5,Add 1.90%
+CPRT,Copart Inc.,2.24,729542,19902000.0,27.28,Buy
+SPGI,S&P Global Inc.,2.09,47114,18585000.0,394.47,Add 2.45%
+FIVE,Five Below Inc.,2.05,83199,18268000.0,219.57,Reduce 21.26%
+DIS,Walt Disney Co.,1.97,167355,17556000.0,104.9,Add 4.17%
+SKYD,Skydance Corp.,0.75,648841,6703000.0,10.33,Add 0.00%
+MRK,Merck & Co.,0.73,44419,6455000.0,145.32,Reduce 0.48%
+VLO,Valero Energy,0.68,15592,6043000.0,387.57,Reduce 58.85%
+EQNR,Equinor ASA,0.65,138400,5757000.0,41.6,Reduce 14.13%
+XOM,ExxonMobil Holdings Corp.,0.61,33176,5399000.0,162.74,Reduce 41.98%
+DINO,HF Sinclair Corp.,0.55,45787,4914000.0,107.32,Reduce 81.84%
+TRV,Travelers Companies Inc.,0.54,13387,4773000.0,356.54,Reduce 29.91%
+SBUX,Starbucks Corp.,0.48,45885,4311000.0,93.95,Add 0.27%
+CMI,Cummins Inc.,0.39,6762,3493000.0,516.56,Reduce 47.87%
+COST,Costco Co.,0.34,3352,3051000.0,910.2,Reduce 0.06%
+GLDM,SPDR Gold Minishares Trust,0.22,24063,1977000.0,82.16,
+GE,GE Aerospace,0.21,5994,1872000.0,312.31,Reduce 35.91%
+GEV,Ge Vernova Inc,0.21,1994,1895000.0,950.35,
+SMHI,SEACOR Marine Holdings Inc.,0.19,208175,1690000.0,8.12,
+AAPL,Apple Inc.,0.16,4141,1379000.0,333.01,Reduce 10.75%
+NXPI,NXP Semiconductors NV,0.15,5605,1331000.0,237.47,Reduce 26.85%
+CVX,Chevron Corp.,0.13,5838,1192000.0,204.18,Reduce 3.71%
+AXP,American Express,0.1,2996,911000.0,304.07,Reduce 9.51%
+GOOG,Alphabet Inc. CL C,0.09,2432,829000.0,340.87,
+MBGL,Mobility Global Inc,0.09,45973,788000.0,17.14,Buy
+PHYS,Sprott Physical Gold Trust,0.08,23869,746000.0,31.25,
+SGOV,Ishares 0 3 Month Treasury B,0.05,4360,439000.0,100.69,Reduce 49.12%
+SHEL,Shell plc,0.05,4968,472000.0,95.01,
+MA,Mastercard Inc.,0.04,658,363000.0,551.67,
+PM,Philip Morris Intl.,0.04,1762,336000.0,190.69,
+PSX,Phillips 66,0.04,1472,376000.0,255.43,
+SYF,Synchrony Financial,0.04,4437,315000.0,70.99,
+GEHC,GE HealthCare Technologies Inc.,0.03,4581,299000.0,65.27,
+GOOGL,Alphabet Inc.,0.03,700,241000.0,344.29,
+MSFT,Microsoft Corp.,0.03,476,244000.0,512.61,Reduce 25.74%
+SIVR,Abrdn Physical Silver Shares,0.03,4245,243000.0,57.24,
+JNJ,Johnson & Johnson,0.02,794,210000.0,264.48,
+NFLX,Netflix Inc.,0.02,2980,207000.0,69.46,
+SUNB,Sunbelt Rentals Holdings Inc,0.02,2774,203000.0,73.18,

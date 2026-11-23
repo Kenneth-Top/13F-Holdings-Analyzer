@@ -1,0 +1,21 @@
+ticker,issuer,portfolio_pct,shares,value,reported_price,activity
+MA,Mastercard Inc.,22.04,1759235,970165000.0,551.47,Reduce 11.59%
+MCO,Moody's Corp.,10.51,1018916,462720000.0,454.13,Reduce 11.93%
+KKR,KKR & Co. L.P.,8.94,4309991,393502000.0,91.3,Reduce 13.48%
+BN,Brookfield Corp.,8.7,10502604,382925000.0,36.46,Reduce 13.34%
+ROP,Roper Technologies Inc.,7.96,1002383,350243000.0,349.41,Reduce 14.80%
+V,Visa Inc.,7.59,930084,334207000.0,359.33,Reduce 16.28%
+CSGP,CoStar Group Inc.,6.73,10809798,296188000.0,27.4,Reduce 7.60%
+FICO,Fair Isaac Corp.,5.06,376072,222811000.0,592.47,Add 3.94%
+CPRT,Copart Inc.,4.6,7417241,202342000.0,27.28,Reduce 7.12%
+CCC,CCC Intelligent Solutions Hldgs Inc.,4.42,29192329,194421000.0,6.66,Reduce 2.23%
+ORLY,O'Reilly Automotive,3.94,2030061,173388000.0,85.41,Reduce 6.09%
+NOW,ServiceNow Inc.,3.79,1246099,166990000.0,134.01,
+CRM,Salesforce.com,3.74,717799,164785000.0,229.57,
+SOPH,Sophia Genetics SA,0.71,3719140,31166000.0,8.38,
+GSHD,Goosehead Insurance Inc.,0.43,414493,18801000.0,45.36,Reduce 6.52%
+TDG,TransDigm Group Inc.,0.28,11500,12450000.0,1082.61,Buy
+ROL,Rollins Inc.,0.22,320000,9638000.0,30.12,Buy
+PRM,Perimeter Solutions SA,0.15,250000,6580000.0,26.32,
+AMT,American Tower Corp.,0.1,28219,4619000.0,163.68,Reduce 3.54%
+BRK.B,Berkshire Hathaway CL B,0.09,7984,3976000.0,498.0,Reduce 2.44%

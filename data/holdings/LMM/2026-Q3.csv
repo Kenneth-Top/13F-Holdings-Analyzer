@@ -1,0 +1,54 @@
+ticker,issuer,portfolio_pct,shares,value,reported_price,activity
+NBR,Nabors Industries Ltd.,8.66,511215,39936000.0,78.12,Add 14.76%
+GTN,Gray Television Inc.,7.93,8124990,36562000.0,4.5,Add 12.17%
+CRGY,Crescent Energy Inc A,7.31,2616649,33729000.0,12.89,Add 25.04%
+SPUU,Dir Dai S&P  500 Bu 2x ETF Us,6.9,143568,31816000.0,221.61,Add 25.85%
+CNDT,Conduent Inc.,4.66,13775520,21490000.0,1.56,Add 6.08%
+CNXC,Concentrix Corp.,4.6,851125,21236000.0,24.95,Buy
+QUAD,Quad/Graphics Inc.,4.0,2000819,18468000.0,9.23,Reduce 21.17%
+BLMN,Bloomin Brands Inc.,3.88,2309029,17895000.0,7.75,Reduce 10.71%
+LNC,Lincoln National,3.8,435535,17535000.0,40.26,Reduce 27.79%
+COTY,Coty Inc.,3.73,6585045,17187000.0,2.61,Add 68.08%
+DCH,Dauch Corp.,3.47,3066165,16005000.0,5.22,Add 34.36%
+VTRS,Viatris Inc.,2.82,733164,12992000.0,17.72,
+JELD,JELD-WEN Holding Inc.,2.73,6834380,12575000.0,1.84,Reduce 4.27%
+UPS,United Parcel Service,2.35,116003,10839000.0,93.44,
+CTO,CTO Realty Growth Inc.,2.33,524900,10755000.0,20.49,Reduce 2.78%
+FOSL,Fossil Inc.,2.26,1585560,10417000.0,6.57,Reduce 26.03%
+JXN,Jackson Financial Inc.,2.25,80142,10364000.0,129.32,
+BFH,Bread Financial Holdings Inc.,2.06,97198,9501000.0,97.75,Reduce 26.81%
+MSTR,MicroStrategy Inc.,2.02,60848,9315000.0,153.09,Add 21.20%
+TDAY,Gannett Co.,1.93,1416035,8907000.0,6.29,Add 1.07%
+VZ,Verizon Communications,1.67,168000,7706000.0,45.87,
+UPBD,Upbound Group Inc.,1.54,451401,7087000.0,15.7,Add 74.96%
+MRP,Millrose Properties,1.49,265300,6890000.0,25.97,Add 15.70%
+ITRN,Ituran Location & Control Ltd.,1.17,105700,5414000.0,51.22,Reduce 20.94%
+CHRD,Chord Energy,1.14,39096,5242000.0,134.08,Reduce 43.42%
+OMF,OneMain Holdings,1.0,82941,4594000.0,55.39,
+ARLP,Alliance Resource Partners LP,0.98,186981,4542000.0,24.29,
+BMY,Bristol-Myers Squibb,0.94,69500,4337000.0,62.4,
+META,Meta Platforms Inc.,0.94,5951,4316000.0,725.26,Reduce 7.19%
+UGI,UGI Corp.,0.94,121000,4316000.0,35.67,
+HRB,H&R Block Inc.,0.86,97500,3983000.0,40.85,Buy
+BBW,Build-A-Bear Workshop Inc.,0.83,153567,3850000.0,25.07,Add 14.97%
+CROX,Crocs Inc.,0.73,28856,3385000.0,117.31,
+ACI,Albertsons Co Inc.,0.68,272000,3158000.0,11.61,Buy
+MELI,Mercadolibre Inc.,0.64,1712,2959000.0,1728.39,
+FIGR,Figure Technology Solut Cl A,0.57,91103,2628000.0,28.85,Add 1.60%
+AMP,Ameriprise Financial Inc.,0.47,4428,2180000.0,492.32,
+LYB,LyondellBasell Industries,0.46,36750,2112000.0,57.47,Reduce 3.29%
+CTRN,Citi Trends Inc.,0.44,39200,2021000.0,51.56,Reduce 27.68%
+CART,Maplebear Inc,0.43,45645,1968000.0,43.12,
+CG,Carlyle Group,0.34,40000,1586000.0,39.65,
+ABNB,Airbnb Inc.,0.31,8921,1433000.0,160.63,
+PRDO,Perdoceo Education Corp.,0.27,40288,1247000.0,30.95,
+REZI,Resideo Technologies Inc.,0.27,68931,1251000.0,18.15,
+PINS,Pinterest Inc.,0.24,57860,1093000.0,18.89,
+FOUR,Shift4 Payments Inc. CL A,0.23,29965,1084000.0,36.18,
+LAD,Lithia Motors Inc.,0.17,2712,791000.0,291.67,
+ZD,Ziff Davis Inc.,0.17,13602,771000.0,56.68,Reduce 73.12%
+ADIG,ADI Global Distribution Inc.,0.13,34465,618000.0,17.93,Buy
+VRM,Vroom Inc,0.13,58488,579000.0,9.9,
+UNFI,United Natural Foods,0.05,4705,211000.0,44.85,
+TPC,Tutor Perini Corp.,0.04,2470,204000.0,82.59,
+WAL,Western Alliance Bancorp,0.04,2755,207000.0,75.14,Reduce 93.40%

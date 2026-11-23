@@ -1,0 +1,10 @@
+ticker,issuer,portfolio_pct,shares,value,reported_price,activity
+SGOV,Ishares 0 3 Month Treasury B,19.96,690800,69550000.0,100.68,Add 80.37%
+AMZN,Amazon.com Inc.,19.81,277040,69025000.0,249.15,Reduce 1.18%
+BN,Brookfield Corp.,14.41,1376910,50202000.0,36.46,Reduce 1.14%
+BRK.A,Berkshire Hathaway CL A,13.51,63,47061000.0,747000.0,
+GOOGL,Alphabet Inc.,9.73,98535,33904000.0,344.08,Reduce 1.50%
+MKL,Markel Group Inc.,7.07,14390,24642000.0,1712.44,Reduce 29.13%
+SPOT,Spotify Technology S.A.,5.51,39370,19188000.0,487.38,
+TRUP,Trupanion Inc.,5.21,776490,18139000.0,23.36,
+TSLA,Tesla Inc.,4.79,47050,16694000.0,354.81,Reduce 0.72%

@@ -1,0 +1,22 @@
+ticker,issuer,portfolio_pct,shares,value,reported_price,activity
+V,Visa Inc.,13.47,2316250,832298000.0,359.33,
+AMZN,Amazon.com Inc.,12.11,3002700,748123000.0,249.15,Add 2.07%
+CRM,Salesforce.com,11.13,2994509,687449000.0,229.57,
+META,Meta Platforms Inc.,10.75,915674,664028000.0,725.18,
+BLK,BlackRock Inc.,8.41,491200,519832000.0,1058.29,Reduce 15.56%
+RKT,Rocket Companies Inc.,7.53,40428074,465327000.0,11.51,Reduce 2.98%
+SPOT,Spotify Technology S.A.,3.92,497000,242228000.0,487.38,Reduce 5.66%
+KKR,KKR & Co. L.P.,3.85,2606600,237983000.0,91.3,Reduce 26.74%
+TOST,Toast Inc.,3.84,8180338,237148000.0,28.99,Reduce 42.12%
+LLYVK,Liberty Media Corp. Series C Live,3.23,2051887,199546000.0,97.25,Reduce 5.55%
+A,Agilent Technologies,2.94,1055600,181890000.0,172.31,Buy
+MDLN,Medline Inc Cl A,2.33,4154600,144165000.0,34.7,Buy
+AJG,Arthur J. Gallagher & Co.,2.21,598600,136547000.0,228.11,Buy
+RYAN,Ryan Specialty Holdings Inc,2.21,3682200,136241000.0,37.0,Buy
+SSD,Simpson Manufacturing,2.17,783042,133806000.0,170.88,Reduce 5.73%
+MSI,Motorola Solutions Inc.,2.09,290000,129331000.0,445.97,Buy
+WIX,Wix.com Ltd.,2.03,1792170,125300000.0,69.92,Add 63.02%
+EFX,Equifax Inc.,1.98,892800,122528000.0,137.24,Buy
+TRU,TransUnion,1.98,2004800,122533000.0,61.12,Buy
+LLYVA,Liberty Media Corp. Series A Live,1.12,734039,69469000.0,94.64,Reduce 6.51%
+LYV,Live Nation Inc.,0.68,247766,41947000.0,169.3,Reduce 17.98%

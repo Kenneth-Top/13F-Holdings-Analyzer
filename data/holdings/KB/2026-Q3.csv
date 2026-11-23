@@ -1,0 +1,48 @@
+ticker,issuer,portfolio_pct,shares,value,reported_price,activity
+C,Citigroup Inc.,17.85,829645,107422000.0,129.48,Reduce 0.80%
+BAYRY,Bayer Ag Sponsored ADR,14.41,6423358,86718000.0,13.5,Reduce 1.46%
+FLG,Flagstar Financial Inc.,7.86,4051827,47285000.0,11.67,Reduce 0.56%
+GOOG,Alphabet Inc. CL C,6.69,118113,40246000.0,340.74,Reduce 2.31%
+DIS,Walt Disney Co.,6.17,353847,37119000.0,104.9,Reduce 1.46%
+Z,Zillow Group Inc.,6.01,1334321,36200000.0,27.13,Add 12.86%
+MRK,Merck & Co.,4.93,204238,29678000.0,145.31,Reduce 6.39%
+BP,BP plc,4.54,621049,27320000.0,43.99,Reduce 0.63%
+IDT,IDT Corp. CL B,4.2,316325,25297000.0,79.97,Reduce 10.05%
+SEG,Seaport Entertainment Group,3.55,934535,21392000.0,22.89,Add 1.91%
+SHAK,Shake Shack Inc.,3.53,362315,21261000.0,58.68,Buy
+SEB,Seaboard Corp.,3.25,4959,19578000.0,3947.97,Reduce 7.98%
+OGN,Organon & Co.,3.21,1408069,19291000.0,13.7,Reduce 47.27%
+PTEN,Patterson-UTI Energy Inc.,3.0,1655592,18079000.0,10.92,Reduce 0.49%
+MBI,MBIA Inc.,2.98,4204370,17911000.0,4.26,Reduce 0.23%
+PFE,Pfizer Inc.,1.91,403301,11502000.0,28.52,Reduce 13.08%
+BMY,Bristol-Myers Squibb,1.61,155297,9691000.0,62.4,Reduce 10.83%
+GSK,GSK plc,0.91,113552,5470000.0,48.17,Reduce 28.33%
+XOM,ExxonMobil Holdings Corp.,0.44,16105,2621000.0,162.74,Reduce 8.78%
+FBAK,First National Bank Alaska,0.27,4920,1616000.0,328.46,
+GNE,Genie Energy Ltd.,0.27,101113,1616000.0,15.98,Reduce 33.45%
+NVS,Novartis AG,0.27,11286,1609000.0,142.57,Reduce 14.41%
+CSX,CSX Corp.,0.26,34231,1592000.0,46.51,Reduce 1.58%
+FRFHF,Fairfax Financial Holdings Ltd.,0.19,738,1154000.0,1563.69,Reduce 27.50%
+TRMLF,Tourmaline Oil Corp,0.19,26959,1157000.0,42.92,
+MSFT,Microsoft Corp.,0.18,2168,1112000.0,512.92,
+AAPL,Apple Inc.,0.17,3092,1030000.0,333.12,
+JPM,JPMorgan Chase & Co.,0.16,2868,949000.0,330.89,Reduce 0.35%
+SEIC,SEI Investments,0.11,6596,677000.0,102.64,
+PEYUF,Peyto Exploration & Development Corp.,0.08,29807,480000.0,16.1,Reduce 4.79%
+BAC,Bank of America Corp.,0.07,7259,395000.0,54.42,Reduce 23.26%
+CVX,Chevron Corp.,0.07,1953,399000.0,204.3,
+HLN,Haleon Plc ADR,0.07,45789,412000.0,9.0,Reduce 21.51%
+WRLC,Windrock Ltd Co,0.07,792,436000.0,550.51,Reduce 1.86%
+DB,Deutsche Bank AG,0.06,10000,359000.0,35.9,
+GTX,Garrett Motion Inc.,0.05,10918,284000.0,26.01,Buy
+OBT,Orange County Bancorp Inc,0.05,8000,296000.0,37.0,
+AM,Antero Midstream Corp.,0.04,11806,238000.0,20.16,
+BX,Blackstone Group,0.04,2300,258000.0,112.17,
+IBM,International Business Machines,0.04,1028,226000.0,219.84,Reduce 16.29%
+PEG,Public Serv. Enterprise Inc.,0.04,3524,237000.0,67.25,
+PEP,PepsiCo Inc.,0.04,1800,228000.0,126.67,
+PG,Procter & Gamble,0.04,1712,249000.0,145.44,Reduce 2.28%
+PNC,PNC Financial Services,0.04,1130,251000.0,222.12,Reduce 15.80%
+VZ,Verizon Communications,0.04,5682,261000.0,45.93,
+PIFYF,Pine Cliff Energy Ltd,0.03,526000,189000.0,0.36,Add 1.15%
+RFL,Rafael Holdings Inc.,0.01,46746,62000.0,1.33,Reduce 68.94%

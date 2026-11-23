@@ -1,0 +1,9 @@
+ticker,issuer,portfolio_pct,shares,value,reported_price,activity
+MSFT,Microsoft Corp.,32.15,2641022,1354580000.0,512.9,Add 13.13%
+AMZN,Amazon.com Inc.,28.53,4824972,1202142000.0,249.15,Reduce 15.79%
+TDG,TransDigm Group Inc.,21.67,843256,912909000.0,1082.6,Reduce 3.71%
+MA,Mastercard Inc.,9.21,704026,388249000.0,551.47,Reduce 7.91%
+V,Visa Inc.,6.56,769712,276581000.0,359.33,Reduce 7.98%
+MCO,Moody's Corp.,1.43,132969,60385000.0,454.13,Reduce 56.06%
+GOOGL,Alphabet Inc.,0.32,39694,13658000.0,344.08,Reduce 5.48%
+HLT,Hilton Worldwide Holdings,0.11,15202,4836000.0,318.12,

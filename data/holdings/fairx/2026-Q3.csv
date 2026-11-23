@@ -1,0 +1,15 @@
+ticker,issuer,portfolio_pct,shares,value,reported_price,activity
+JOE,St. Joe Co.,77.17,18182367,1196036000.0,65.78,
+EPD,Enterprise Products Partners LP,12.54,5458600,194381000.0,35.61,Add 0.05%
+BRK.B,Berkshire Hathaway CL B,3.22,100372,49980000.0,497.95,Add 14.25%
+OZK,Bank OZK,2.73,921452,42350000.0,45.96,Add 0.02%
+WRB,W.R. Berkley Corp.,1.12,256350,17314000.0,67.54,
+BRK.A,Berkshire Hathaway CL A,1.01,21,15687000.0,747000.0,Add 90.91%
+PGR,Progressive Corp.,0.97,72200,14968000.0,207.31,
+PFE,Pfizer Inc.,0.43,231000,6588000.0,28.52,
+KHC,Kraft Heinz Co.,0.3,202300,4596000.0,22.72,
+CF,CF Industries Holdings Inc.,0.15,19900,2292000.0,115.18,Buy
+CPB,Campbell's Co.,0.15,116500,2310000.0,19.83,
+UPS,United Parcel Service,0.14,23800,2224000.0,93.45,
+AAPL,Apple Inc.,0.05,2400,799000.0,332.92,
+HOMB,Home Bancshares Inc.,0.02,12100,341000.0,28.18,

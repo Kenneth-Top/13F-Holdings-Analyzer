@@ -1,0 +1,52 @@
+ticker,issuer,portfolio_pct,shares,value,reported_price,activity
+META,Meta Platforms Inc.,7.23,290736,210836000.0,725.18,Reduce 4.01%
+GOOG,Alphabet Inc. CL C,6.83,584916,199304000.0,340.74,Reduce 3.39%
+SCHW,Charles Schwab Corp.,5.7,1700220,166180000.0,97.74,Add 1.11%
+HEI.A,HEICO Corp. CL A,5.62,717882,163914000.0,228.33,Reduce 2.36%
+ADP,Automatic Data Processing Inc.,5.58,630632,162741000.0,258.06,Reduce 3.65%
+MEDP,Medpace Holdings Inc.,5.24,244746,152766000.0,624.18,Reduce 3.62%
+AME,Ametek Inc.,4.87,574071,142215000.0,247.73,Reduce 4.13%
+V,Visa Inc.,4.58,371618,133533000.0,359.33,Reduce 4.69%
+FIVE,Five Below Inc.,4.36,579303,127198000.0,219.57,Reduce 3.15%
+PGR,Progressive Corp.,3.63,511183,105973000.0,207.31,Reduce 5.74%
+GOOGL,Alphabet Inc.,3.61,305986,105284000.0,344.08,Reduce 1.33%
+RMD,ResMed Inc.,2.8,369970,81800000.0,221.1,Reduce 4.56%
+BKNG,Booking Holdings Inc.,2.75,492786,80280000.0,162.91,Reduce 5.72%
+KNSL,Kinsale Capital Group Inc.,2.63,237434,76632000.0,322.75,Reduce 1.37%
+NVR,NVR Inc.,2.62,12433,76518000.0,6154.43,Reduce 6.08%
+BRK.B,Berkshire Hathaway CL B,2.6,152192,75784000.0,497.95,Reduce 38.74%
+IBP,Installed Building Products,2.51,381695,73240000.0,191.88,Reduce 4.02%
+ANET,Arista Networks Inc.,2.37,339114,69040000.0,203.59,Reduce 0.23%
+BFAM,Bright Horizons Family Solutions Inc.,2.3,1054380,67185000.0,63.72,Reduce 2.44%
+NYT,New York Times CL A,2.14,978455,62328000.0,63.7,Add 101.98%
+MSA,MSA Safety Inc.,1.99,325824,57958000.0,177.88,Add 95.92%
+DIS,Walt Disney Co.,1.8,501042,52559000.0,104.9,Reduce 2.82%
+OZK,Bank OZK,1.79,1135765,52200000.0,45.96,Reduce 5.20%
+KEYS,Keysight Technologies Inc.,1.66,133431,48574000.0,364.04,Reduce 6.74%
+VEEV,Veeva Systems Inc.,1.51,154033,43969000.0,285.45,Add 62.22%
+BRO,Brown & Brown Inc.,1.5,717531,43698000.0,60.9,Reduce 4.75%
+ADI,Analog Devices,1.19,87888,34866000.0,396.71,Reduce 5.81%
+MKL,Markel Group Inc.,1.17,19860,34009000.0,1712.44,Reduce 35.68%
+LFUS,Littelfuse Inc.,1.01,69519,29458000.0,423.74,Reduce 6.21%
+SUNB,Sunbelt Rentals Holdings Inc,0.69,275861,20196000.0,73.21,Add 11.97%
+WSO,Watsco Inc.,0.68,65688,19883000.0,302.69,Reduce 0.44%
+AXP,American Express,0.59,56293,17119000.0,304.11,Add 20.54%
+AAON,AAON Inc.,0.58,203872,16872000.0,82.76,Reduce 0.44%
+JPM,JPMorgan Chase & Co.,0.54,47204,15616000.0,330.82,Reduce 1.40%
+MA,Mastercard Inc.,0.54,28558,15749000.0,551.47,Reduce 0.90%
+TWFG,Twfg Inc,0.54,652319,15662000.0,24.01,Reduce 0.02%
+AMZN,Amazon.com Inc.,0.43,49902,12433000.0,249.15,Buy
+HWKN,Hawkins Inc.,0.41,95259,12003000.0,126.0,Add 0.32%
+FND,Floor & Decor Holdings,0.35,225417,10326000.0,45.81,Reduce 1.94%
+FERG,Ferguson Enterprises Inc.,0.28,37119,8263000.0,222.61,Reduce 0.70%
+PIPR,Piper Sandler Companies,0.16,69000,4552000.0,65.97,Buy
+BRK.A,Berkshire Hathaway CL A,0.15,6,4482000.0,747000.0,Reduce 33.33%
+AAPL,Apple Inc.,0.14,12436,4141000.0,332.98,Reduce 4.30%
+SPY,SPDR S&P 500 ETF Trust,0.07,2741,2090000.0,762.5,Add 19.49%
+COF,Capital One Financial,0.06,8366,1615000.0,193.04,Buy
+TSM,Taiwan Semiconductor S.A.,0.06,3647,1664000.0,456.27,Reduce 0.22%
+GLD,SPDR Gold Trust,0.05,3876,1476000.0,380.8,
+YUMC,Yum China Holdings Inc.,0.05,36036,1481000.0,41.1,
+ITB,Ishares U.S. Home Constructi,0.03,11468,998000.0,87.02,Reduce 1.66%
+MSFT,Microsoft Corp.,0.03,1746,896000.0,513.17,Reduce 2.29%
+QQQ,Invesco Qqq Trust Series 1,0.01,391,289000.0,739.13,

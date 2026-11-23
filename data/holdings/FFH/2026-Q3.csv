@@ -1,0 +1,35 @@
+ticker,issuer,portfolio_pct,shares,value,reported_price,activity
+EQX,Equinox Gold Corp,24.51,58399504,649089000.0,11.11,Buy
+EGO,Eldorado Gold Corp.,19.89,13746506,526719000.0,38.32,
+KHC,Kraft Heinz Co.,12.27,14306500,325044000.0,22.72,
+CVS,CVS Health Corp.,8.78,2712000,232418000.0,85.7,
+UAA,Under Armour Inc.,7.64,45356965,202292000.0,4.46,
+CLF,Cleveland-Cliffs Inc.,6.2,14899273,164190000.0,11.02,
+UA,Under Armour CL C,3.61,21999128,95696000.0,4.35,
+TAP,Molson Coors Beverage Co.,3.16,2294500,83657000.0,36.46,Add 15.04%
+WEN,Wendy's Co.,1.93,8005627,51076000.0,6.38,
+ATS,Ats Corp,1.69,2486400,44875000.0,18.05,
+HP,Helmerich & Payne,1.63,1164056,43233000.0,37.14,Reduce 0.86%
+TSM,Taiwan Semiconductor S.A.,1.61,93700,42759000.0,456.34,
+PFE,Pfizer Inc.,1.53,1415900,40396000.0,28.53,Add 35.64%
+BNS,Bank of Nova Scotia,1.23,359100,32674000.0,90.99,
+GM,General Motors,1.09,375965,28946000.0,76.99,
+MRK,Merck & Co.,0.95,172900,25138000.0,145.39,
+COTY,Coty Inc.,0.75,7673468,19951000.0,2.6,Buy
+KSPI,Jsc Kaspi.kz ADR,0.38,106000,9957000.0,93.93,
+RCI,Rogers Communications Inc.,0.18,150200,4636000.0,30.87,
+GTX,Garrett Motion Inc.,0.1,102783,2675000.0,26.03,
+WBD,OLD- Warner Bros. Discovery Inc.,0.1,81900,2533000.0,30.93,
+CNI,Canadian Natl Railway Co.,0.09,19800,2358000.0,119.09,Reduce 20.16%
+IMXI,International Money Express Inc.,0.09,203000,2351000.0,11.58,Buy
+SUNB,Sunbelt Rentals Holdings Inc,0.09,31075,2275000.0,73.21,Buy
+UBER,Uber Technologies Inc.,0.09,36100,2473000.0,68.5,Buy
+CIGI,Colliers International Group Inc.,0.08,25000,2208000.0,88.32,
+DPZ,Dominos Pizza Inc.,0.08,7230,2166000.0,299.59,
+GIL,Gildan Activewear Inc.,0.05,28300,1196000.0,42.26,Buy
+LULU,Lululemon Athletica Inc.,0.05,12500,1202000.0,96.16,
+BRSL,Brightstar Lottery,0.04,110533,1105000.0,10.0,Add 60.82%
+CPRI,Capri Holdings Ltd,0.04,78100,1101000.0,14.1,
+BRK.A,Berkshire Hathaway CL A,0.03,1,747000.0,747000.0,
+PENN,Penn National Gaming Inc.,0.03,54900,804000.0,14.64,
+MX,MagnaChip Semiconductor Corp.,0.01,62500,235000.0,3.76,

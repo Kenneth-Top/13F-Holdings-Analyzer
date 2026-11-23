@@ -1,0 +1,17 @@
+ticker,issuer,portfolio_pct,shares,value,reported_price,activity
+PS,Pershing Square Inc.,33.48,184289699,10309166000.0,55.94,
+UBER,Uber Technologies Inc.,7.62,34268279,2347720000.0,68.51,Reduce 0.17%
+AMZN,Amazon.com Inc.,6.88,8505779,2119215000.0,249.15,Reduce 0.68%
+MSFT,Microsoft Corp.,6.77,4064779,2084825000.0,512.9,Reduce 34.51%
+META,Meta Platforms Inc.,6.67,2833299,2054652000.0,725.18,Reduce 11.35%
+HHH,Howard Hughes Holdings Inc.,6.66,27852064,2050469000.0,73.62,
+BN,Brookfield Corp.,6.08,51331099,1871532000.0,36.46,Reduce 10.70%
+QSR,Restaurant Brands International,5.08,22007079,1564263000.0,71.08,Reduce 14.77%
+NFLX,Netflix Inc.,3.48,15412744,1072419000.0,69.58,Add 17.82%
+MA,Mastercard Inc.,3.38,1888419,1041406000.0,551.47,Reduce 11.12%
+V,Visa Inc.,3.35,2870720,1031536000.0,359.33,Reduce 12.22%
+SPGI,S&P Global Inc.,3.32,2593155,1022922000.0,394.47,
+ICE,Intercontinental Exchange Inc.,3.28,6635899,1008856000.0,152.03,Buy
+ALC,Alcon Inc.,3.1,14736308,954176000.0,64.75,Buy
+PSUS,Pershing Square Usa Ltd,0.48,4000000,148400000.0,37.1,
+SEG,Seaport Entertainment Group,0.37,5023780,114994000.0,22.89,

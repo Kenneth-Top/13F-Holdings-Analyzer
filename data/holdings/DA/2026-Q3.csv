@@ -1,0 +1,14 @@
+ticker,issuer,portfolio_pct,shares,value,reported_price,activity
+VEEV,Veeva Systems Inc.,14.1,845653,241392000.0,285.45,Buy
+APP,Applovin Corp.,10.21,602035,174849000.0,290.43,Add 37.04%
+META,Meta Platforms Inc.,9.3,219583,159237000.0,725.18,Add 9.85%
+SPGI,S&P Global Inc.,8.58,372465,146926000.0,394.47,Add 17.71%
+RPRX,Royalty Pharma plc,8.23,2415667,140978000.0,58.36,Reduce 1.66%
+BKNG,Booking Holdings Inc.,7.93,833307,135754000.0,162.91,Add 12.38%
+UBER,Uber Technologies Inc.,7.92,1980066,135654000.0,68.51,Add 12.38%
+ASML,ASML Holding NV,7.85,74237,134493000.0,1811.67,Reduce 43.05%
+TYL,Tyler Technologies Inc.,7.47,401725,127990000.0,318.6,Buy
+LYV,Live Nation Inc.,7.28,736832,124746000.0,169.3,Add 12.38%
+AER,AerCap Holdings N.V.,5.71,681642,97829000.0,143.52,Reduce 11.11%
+AXON,Axon Enterprise Inc.,4.38,177631,75053000.0,422.52,Buy
+ACWI,iShares MSCI ACWI ETF,1.03,111158,17648000.0,158.77,Buy

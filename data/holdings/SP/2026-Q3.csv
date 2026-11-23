@@ -1,0 +1,13 @@
+ticker,issuer,portfolio_pct,shares,value,reported_price,activity
+BABA,Alibaba Group Holdings,19.09,415121,44642000.0,107.54,Add 1.46%
+AMZN,Amazon.com Inc.,15.65,146853,36588000.0,249.15,Reduce 6.47%
+OKTA,Okta Inc.,13.18,147316,30805000.0,209.11,Reduce 37.24%
+ZS,Zscaler Inc.,10.5,123130,24555000.0,199.42,Reduce 26.40%
+MSFT,Microsoft Corp.,9.31,42434,21764000.0,512.89,Reduce 6.73%
+FWONK,Liberty Media Corp Formula One Series C,6.3,159494,14737000.0,92.4,Reduce 6.62%
+CR,Crane Co,5.52,63267,12908000.0,204.02,Reduce 22.25%
+CPNG,Coupang Inc.,5.1,860162,11930000.0,13.87,Reduce 6.51%
+BRZE,Braze Inc A,4.79,445872,11191000.0,25.1,Reduce 30.46%
+GDS,GDS Holdings Ltd,4.74,354945,11085000.0,31.23,Reduce 6.61%
+YNDX,Yandex N.V.,2.93,29000,6841000.0,235.9,Buy
+CEG,Constellation Energy Corp.,2.89,26584,6753000.0,254.02,Reduce 6.56%

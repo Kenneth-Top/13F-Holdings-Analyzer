@@ -1,0 +1,6 @@
+ticker,issuer,portfolio_pct,shares,value,reported_price,activity
+BRK.A,Berkshire Hathaway CL A,47.32,145,108316000.0,747006.9,
+CROX,Crocs Inc.,21.75,424370,49783000.0,117.31,Reduce 26.47%
+PDD,Pinduoduo Inc.,13.11,385004,30007000.0,77.94,Reduce 7.23%
+PYPL,PayPal Holdings Inc.,9.56,416407,21874000.0,52.53,Reduce 33.79%
+SGOV,Ishares 0 3 Month Treasury B,8.27,188000,18928000.0,100.68,

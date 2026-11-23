@@ -1,0 +1,13 @@
+ticker,issuer,portfolio_pct,shares,value,reported_price,activity
+GE,GE Aerospace,29.83,47368233,14792625000.0,312.29,Reduce 0.13%
+V,Visa Inc.,22.02,30384133,10917931000.0,359.33,Reduce 0.36%
+MCO,Moody's Corp.,13.08,14279021,6484532000.0,454.13,Reduce 0.38%
+SPGI,S&P Global Inc.,11.2,14081957,5554910000.0,394.47,
+CP,Canadian Pacific Kansas City,7.64,44469458,3787135000.0,85.16,Reduce 1.89%
+GOOG,Alphabet Inc. CL C,6.92,10067338,3430345000.0,340.74,Add 1.29%
+FER,Ferrovial Se,2.27,20940441,1127199000.0,53.83,
+CNI,Canadian Natl Railway Co.,2.26,9433422,1122650000.0,119.01,
+MLM,Martin Marietta,1.74,1800889,864085000.0,479.81,Add 36.94%
+GOOGL,Alphabet Inc.,1.64,2361288,812472000.0,344.08,Reduce 3.90%
+VMC,Vulcan Materials,1.37,2776873,679306000.0,244.63,Add 13.48%
+MBGL,Mobility Global Inc,0.02,623651,10696000.0,17.15,Buy

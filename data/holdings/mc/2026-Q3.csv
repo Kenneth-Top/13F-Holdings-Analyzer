@@ -1,0 +1,201 @@
+ticker,issuer,portfolio_pct,shares,value,reported_price,activity
+NVDA,NVIDIA Corp.,6.75,3697096,844343000.0,228.38,Add 20.95%
+MSFT,Microsoft Corp.,6.38,1555188,797656000.0,512.9,Add 86.84%
+META,Meta Platforms Inc.,6.04,1042347,755889000.0,725.18,Add 36.43%
+GOOG,Alphabet Inc. CL C,5.32,1953616,665675000.0,340.74,Add 35.47%
+INTC,Intel Corp.,4.97,5171793,621805000.0,120.23,Add 40.96%
+AMZN,Amazon.com Inc.,4.86,2440844,608136000.0,249.15,Add 20.78%
+AMD,Advanced Micro Devices,4.1,837749,512501000.0,611.76,Reduce 14.19%
+DHR,Danaher Corp.,3.92,2213027,490296000.0,221.55,Buy
+NU,Nu Holdings Ltd,3.72,36718732,464859000.0,12.66,Add 3.28%
+TSM,Taiwan Semiconductor S.A.,3.67,1005351,458631000.0,456.19,Add 41.25%
+GFL,Gfl Environmental Inc Sub Vt,3.02,9042745,378195000.0,41.82,Reduce 11.37%
+PM,Philip Morris Intl.,2.83,1857385,354426000.0,190.82,Add 27.47%
+MLM,Martin Marietta,2.62,682686,327560000.0,479.81,Buy
+NTRA,Natera Inc.,2.39,724344,299379000.0,413.31,Reduce 46.61%
+INSM,Insmed Inc.,2.3,2521754,287833000.0,114.14,Add 17.25%
+RGEN,Repligen Corp.,2.18,1417489,272484000.0,192.23,Reduce 28.57%
+MNST,Monster Beverage Corp.,2.15,6468025,269199000.0,41.62,Add 22.95%
+SNOW,Snowflake Inc.,2.07,761928,258720000.0,339.56,Reduce 22.07%
+MDLN,Medline Inc Cl A,1.95,7040804,244316000.0,34.7,Buy
+SHW,Sherwin-Williams,1.93,745108,240871000.0,323.27,Add 29.58%
+ELS,Equity LifeStyle Properties Inc.,1.88,4040173,235663000.0,58.33,Buy
+CPT,Camden Property Trust,1.84,2378245,230048000.0,96.73,Add 39.30%
+DPC,Dpc Holdings Plc,1.73,5126868,216661000.0,42.26,
+RTX,RTX Corp.,1.69,1141687,211954000.0,185.65,Reduce 26.37%
+CVNA,Carvana Co.,1.61,3215478,201096000.0,62.54,Add 21.86%
+TMO,Thermo Fisher Scientific,1.61,297568,200873000.0,675.05,Buy
+VOYA,Voya Financial Inc.,1.33,1765908,166843000.0,94.48,Add 33.37%
+LITE,Lumentum Holdings Inc.,1.16,148753,144478000.0,971.26,Add 14314.05%
+MIR,Mirion Technologies Inc,1.08,9555090,134918000.0,14.12,Add 82.17%
+A,Agilent Technologies,1.03,748829,129031000.0,172.31,Buy
+LPX,Louisiana-Pacific Corp.,1.02,1976230,127566000.0,64.55,Buy
+MANE,Veradermics Inc,0.91,941846,114180000.0,121.23,Add 19.22%
+TECH,Bio-Techne Corp.,0.89,1535610,111286000.0,72.47,
+STX,Seagate Technology,0.88,119262,110000000.0,922.34,Add 9756.36%
+BLTE,Belite Bio Inc   ADR,0.83,609906,103574000.0,169.82,Add 53.90%
+FLR,Fluor Corp.,0.74,1943147,93038000.0,47.88,Add 4.63%
+ROIV,Roivant Sciences Ltd,0.67,2307799,84396000.0,36.57,Reduce 18.42%
+PCVX,Vaxcyte Inc.,0.62,1360031,77386000.0,56.9,Reduce 15.70%
+COF,Capital One Financial,0.47,305009,58888000.0,193.07,Reduce 77.97%
+TXG,10x Genomics Inc.,0.39,538008,48614000.0,90.36,Buy
+NAMS,Newamsterdam Pharma Co Nv,0.36,1855630,45129000.0,24.32,Reduce 43.21%
+WVE,Wave Life Sciences Ltd.,0.29,9720563,35966000.0,3.7,Reduce 5.42%
+IVVD,Invivyd Inc.,0.17,24442160,21267000.0,0.87,Add 28.84%
+MAIR,Madison Air Solutions Corp A,0.13,661730,16279000.0,24.6,Buy
+RCKT,Rocket Pharmaceuticals Inc.,0.08,3839663,10098000.0,2.63,Reduce 2.15%
+GOOGL,Alphabet Inc.,0.05,19566,6732000.0,344.07,Buy
+COST,Costco Co.,0.04,5082,4626000.0,910.27,Buy
+BAC,Bank of America Corp.,0.03,69119,3762000.0,54.43,Buy
+C,Citigroup Inc.,0.03,29270,3790000.0,129.48,Buy
+DELL,Dell Technologies Inc.,0.03,6808,3662000.0,537.9,Add 131.96%
+ELF,"e.l.f. Beauty, Inc.",0.03,30994,3129000.0,100.96,Buy
+EPC,Edgewell Personal Care Co.,0.03,148947,4019000.0,26.98,Add 37.73%
+GS,Goldman Sachs Group,0.03,4476,4030000.0,900.36,Buy
+JJSF,J & J Snack Foods,0.03,44036,3367000.0,76.46,Reduce 12.97%
+MO,Altria Group Inc.,0.03,56343,3794000.0,67.34,Add 12.23%
+PG,Procter & Gamble,0.03,29623,4304000.0,145.29,Buy
+PH,Parker-Hannifin,0.03,3313,3165000.0,955.33,Buy
+PRGO,Perrigo Co.,0.03,225300,3325000.0,14.76,Reduce 49.72%
+SNDK,SanDisk Corp.,0.03,15200,3306000.0,217.5,Add 230.43%
+SNY,Sanofi Aventis,0.03,102208,4214000.0,41.23,Add 98.19%
+ACN,Accenture,0.02,11695,2145000.0,183.41,Buy
+ADBE,Adobe Inc.,0.02,12945,3106000.0,239.94,Buy
+ADI,Analog Devices,0.02,5182,2056000.0,396.76,Add 91.64%
+AIG,American International Group,0.02,34621,2576000.0,74.41,Buy
+ALC,Alcon Inc.,0.02,33450,2166000.0,64.75,Add 1.25%
+AMAT,Applied Materials,0.02,5271,2695000.0,511.29,Add 113.57%
+ASML,ASML Holding NV,0.02,1138,2062000.0,1811.95,Add 16.12%
+B,Barrick Mining Corp.,0.02,46412,1890000.0,40.72,Add 246.93%
+BG,Bunge Global SA,0.02,22714,2429000.0,106.94,Reduce 43.24%
+BKNG,Booking Holdings Inc.,0.02,13092,2133000.0,162.92,Buy
+BMY,Bristol-Myers Squibb,0.02,34008,2122000.0,62.4,Buy
+BNS,Bank of Nova Scotia,0.02,21748,1978000.0,90.95,Reduce 52.74%
+CAG,Conagra Brands Inc.,0.02,217837,2928000.0,13.44,Add 142.90%
+CAT,Caterpillar Inc.,0.02,3053,2475000.0,810.68,Buy
+CFG,Citizens Financial Group Inc.,0.02,33283,2122000.0,63.76,Buy
+CI,Cigna Group,0.02,8830,2400000.0,271.8,Buy
+CNQ,Canadian Natural Resources,0.02,63271,2987000.0,47.21,Add 35.05%
+COCO,Vita Coco Co Inc,0.02,33307,1907000.0,57.26,Reduce 35.53%
+CRM,Salesforce.com,0.02,8213,1885000.0,229.51,Buy
+CVX,Chevron Corp.,0.02,14578,2977000.0,204.21,Buy
+GD,General Dynamics,0.02,5924,1966000.0,331.87,Buy
+GEV,Ge Vernova Inc,0.02,2285,2172000.0,950.55,Add 106.04%
+GUTS,Fractyl Health Inc,0.02,331233,2164000.0,6.53,
+INTU,Intuit Inc.,0.02,8120,2239000.0,275.74,Buy
+ITW,Illinois Tool Works,0.02,9910,2550000.0,257.32,Buy
+KO,Coca Cola Co.,0.02,25732,2215000.0,86.08,Reduce 98.72%
+KR,Kroger Co.,0.02,42477,2490000.0,58.62,Buy
+LMT,Lockheed Martin Corp.,0.02,3956,2015000.0,509.35,Buy
+LRCX,Lam Research,0.02,8452,2777000.0,328.56,Add 107.00%
+MCK,McKesson Corp.,0.02,3110,2655000.0,853.7,Buy
+MET,MetLife Inc.,0.02,19934,1877000.0,94.16,Buy
+MRVL,Marvell Technology Inc.,0.02,8739,2309000.0,264.22,Add 106.79%
+MS,Morgan Stanley,0.02,12081,2272000.0,188.06,Buy
+MU,Micron Technology Inc.,0.02,2365,2519000.0,1065.12,Add 41.36%
+NEM,Newmont Corp.,0.02,17246,1989000.0,115.33,Buy
+NVS,Novartis AG,0.02,18623,2655000.0,142.57,Reduce 32.98%
+PBH,Prestige Consumer Healthcare,0.02,49831,2286000.0,45.88,Reduce 2.24%
+PFE,Pfizer Inc.,0.02,96528,2753000.0,28.52,Buy
+REYN,Reynolds Consumer Products Inc.,0.02,136700,2955000.0,21.62,Add 89.53%
+ROK,Rockwell Automation Inc.,0.02,4486,1953000.0,435.35,Buy
+SEB,Seaboard Corp.,0.02,491,1938000.0,3947.05,Reduce 43.11%
+SKHY,Sk Hynix Inc ADR,0.02,11018,2029000.0,184.15,Buy
+SPB,Spectrum Brands Holdings Inc.,0.02,34953,2779000.0,79.51,Add 6.58%
+SU,Suncor Energy Inc.,0.02,40783,2774000.0,68.02,Add 90.81%
+TD,Toronto-Dominion Bank,0.02,20253,2381000.0,117.56,Add 375.20%
+USB,U.S. Bancorp,0.02,41384,2390000.0,57.75,Buy
+VEEV,Veeva Systems Inc.,0.02,7383,2107000.0,285.39,Buy
+VLO,Valero Energy,0.02,6328,2453000.0,387.64,Buy
+WDC,Western Digital Corp.,0.02,5136,2334000.0,454.44,Add 172.90%
+WFC,Wells Fargo,0.02,26078,2088000.0,80.07,Buy
+AAL,American Airlines Group Inc.,0.01,51502,689000.0,13.38,Buy
+ABNB,Airbnb Inc.,0.01,10708,1720000.0,160.63,Buy
+ACGL,Arch Capital Group Ltd.,0.01,11000,1016000.0,92.36,Buy
+ACM,AECOM Technology Corp.,0.01,13855,817000.0,58.97,Buy
+ADM,Archer-Daniels-Midland,0.01,13069,1037000.0,79.35,Buy
+AEIS,Advanced Energy Industries,0.01,2963,835000.0,281.81,Add 85.42%
+AER,AerCap Holdings N.V.,0.01,5825,836000.0,143.52,Buy
+ALAB,Astera Labs Inc,0.01,3029,1078000.0,355.89,Reduce 99.72%
+ALLY,Ally Financial Inc.,0.01,28882,1087000.0,37.64,Buy
+AME,Ametek Inc.,0.01,4181,1036000.0,247.79,Buy
+AMGN,Amgen,0.01,2562,1080000.0,421.55,Buy
+ANET,Arista Networks Inc.,0.01,9143,1861000.0,203.54,Add 34.75%
+APH,Amphenol Corp.,0.01,15954,1345000.0,84.3,Add 24.19%
+ARW,Arrow Electronics,0.01,5117,1162000.0,227.09,Add 102.17%
+ASX,Ase Technology Holding  ADR,0.01,15639,695000.0,44.44,Reduce 25.29%
+ATO,Atmos Energy Corp.,0.01,4733,740000.0,156.35,Buy
+AVGO,Broadcom Inc.,0.01,5247,1843000.0,351.25,Reduce 8.49%
+AXP,American Express,0.01,5145,1565000.0,304.18,Buy
+BAH,Booz Allen Hamilton Hldg Corp.,0.01,9817,681000.0,69.37,Buy
+BE,Bloom Energy Corp.,0.01,6159,1706000.0,276.99,Buy
+BN,Brookfield Corp.,0.01,22541,828000.0,36.73,Buy
+BR,Broadridge Financial Solutions,0.01,4502,725000.0,161.04,Buy
+BRK.B,Berkshire Hathaway CL B,0.01,3560,1773000.0,498.03,Buy
+BTI,British American Tobacco plc,0.01,24255,1319000.0,54.38,Reduce 33.88%
+CAH,Cardinal Health Inc.,0.01,6780,1509000.0,222.57,Buy
+CLS,Celestica Inc,0.01,2874,1039000.0,361.52,Reduce 77.52%
+CM,Can Imperial Bk Of Commerce,0.01,10953,1206000.0,110.11,Buy
+CME,CME Group,0.01,2530,663000.0,262.06,Buy
+CMI,Cummins Inc.,0.01,2651,1369000.0,516.41,Buy
+CNI,Canadian Natl Railway Co.,0.01,5708,679000.0,118.96,Reduce 75.69%
+COHR,Coherent Corp.,0.01,4145,1193000.0,287.82,Add 78.82%
+CRBU,Caribou Biosciences Inc.,0.01,652542,829000.0,1.27,
+CTSH,Cognizant Technology Solutions,0.01,11655,669000.0,57.4,Buy
+CVS,CVS Health Corp.,0.01,19246,1649000.0,85.68,Buy
+DAL,Delta Air Lines Inc.,0.01,11281,942000.0,83.5,Buy
+DD,DuPont de Nemours Inc.,0.01,7349,955000.0,129.95,Buy
+DDOG,DATADOG Inc.,0.01,3108,851000.0,273.81,Buy
+DG,Dollar General,0.01,14601,1746000.0,119.58,Buy
+DHI,D.R. Horton,0.01,13554,1852000.0,136.64,Buy
+DIS,Walt Disney Co.,0.01,13188,1383000.0,104.87,Buy
+DLR,Digital Realty Trust Inc.,0.01,4083,717000.0,175.61,Buy
+DOC,Healthpeak Properties Inc.,0.01,71710,1432000.0,19.97,Buy
+DOCS,Doximity Inc.,0.01,26983,765000.0,28.35,Buy
+ELV,Elevance Health Inc.,0.01,3465,1347000.0,388.74,Buy
+EMR,Emerson Electric,0.01,11588,1797000.0,155.07,Buy
+EOG,EOG Resources,0.01,7216,994000.0,137.75,Buy
+EXPD,Expeditors Int'l,0.01,4933,911000.0,184.67,Buy
+FFIV,F5 Networks,0.01,2864,1275000.0,445.18,Add 82.42%
+FHN,First Horizon Corp.,0.01,55767,1284000.0,23.02,Buy
+FIS,Fidelity National Information Services,0.01,22635,745000.0,32.91,Buy
+FIZZ,National Beverage Corp.,0.01,49978,1459000.0,29.19,Buy
+FLEX,Flex Ltd.,0.01,11881,1307000.0,110.01,Add 124.64%
+FRSH,Freshworks Inc.,0.01,53599,686000.0,12.8,Buy
+FTNT,Fortinet Inc.,0.01,6811,1218000.0,178.83,Buy
+FTS,Fortis Inc.,0.01,12986,686000.0,52.83,Buy
+FTV,Fortive Corp.,0.01,21370,1171000.0,54.8,Buy
+GIB,CGI Inc.,0.01,16425,1117000.0,68.01,Buy
+GIS,General Mills,0.01,29495,949000.0,32.17,Buy
+GLBE,Global E Online Ltd,0.01,18234,724000.0,39.71,Buy
+GM,General Motors,0.01,20884,1608000.0,77.0,Buy
+GNRC,Generac Holdings Inc.,0.01,3555,736000.0,207.03,Add 58.78%
+HAL,Halliburton Co.,0.01,28896,919000.0,31.8,Buy
+HAS,Hasbro Inc.,0.01,15576,1366000.0,87.7,Buy
+HCA,HCA Healthcare Inc.,0.01,3319,1416000.0,426.63,Buy
+HOG,Harley-Davidson,0.01,32308,789000.0,24.42,Buy
+HPE,Hewlett Packard Enterprise,0.01,26252,1677000.0,63.88,Add 47.51%
+HR,Healthcare Realty Trust Inc.,0.01,39855,707000.0,17.74,Buy
+ICE,Intercontinental Exchange Inc.,0.01,6339,964000.0,152.07,Buy
+J,Jacobs Solutions Inc.,0.01,7000,947000.0,135.29,Buy
+JBL,Jabil Inc.,0.01,6189,1775000.0,286.8,Add 215.77%
+JPM,JPMorgan Chase & Co.,0.01,2694,891000.0,330.73,Buy
+KEX,Kirby Corp.,0.01,6385,838000.0,131.25,Buy
+KEYS,Keysight Technologies Inc.,0.01,2860,1041000.0,363.99,Add 25.00%
+KGC,Kinross Gold Corp.,0.01,28350,683000.0,24.09,Add 20.65%
+KNX,Knight-Swift Transportation,0.01,15248,970000.0,63.61,Buy
+KSS,Kohl's Corp.,0.01,42323,781000.0,18.45,Buy
+LEA,Lear Corp.,0.01,11920,1407000.0,118.04,Buy
+LFUS,Littelfuse Inc.,0.01,1717,728000.0,424.0,Add 41.90%
+LHX,L3Harris Technologies Inc.,0.01,6219,1473000.0,236.85,Buy
+LKQ,LKQ Corp.,0.01,36536,834000.0,22.83,Buy
+LUV,Southwest Airlines,0.01,30609,1275000.0,41.65,Buy
+M,Macy's Inc.,0.01,31798,724000.0,22.77,Buy
+MCHP,Microchip Technology,0.01,11830,920000.0,77.77,Add 64.19%
+MDT,Medtronic plc,0.01,13323,1150000.0,86.32,Buy
+MFC,Manulife Financial Corp.,0.01,25564,1090000.0,42.64,Reduce 9.01%
+MGA,Magna International Inc.,0.01,19660,1252000.0,63.68,Buy
+MKL,Markel Group Inc.,0.01,419,718000.0,1713.6,Buy
+MKSI,MKS Instruments,0.01,4266,1132000.0,265.35,Add 108.10%
+MMM,3M Co.,0.01,7217,1185000.0,164.2,Buy
+MOH,Molina Healthcare Inc.,0.01,3686,697000.0,189.09,Buy

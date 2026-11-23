@@ -1,0 +1,11 @@
+ticker,issuer,portfolio_pct,shares,value,reported_price,activity
+IEP,Icahn Enterprises,47.18,658924537,4447740000.0,6.75,Add 6.55%
+CVI,CVR Energy Inc.,38.51,71201875,3630584000.0,50.99,
+UAN,CVR Partners LP,5.47,4164274,515454000.0,123.78,
+CTRI,Centuri Holdings Inc,3.05,14336044,287294000.0,20.04,
+IFF,International Flavors & Fragrances Inc.,2.65,2993728,249916000.0,83.48,Reduce 29.97%
+CZR,Caesars Entertainment,0.77,2440109,72349000.0,29.65,
+MNRO,Monro Inc.,0.75,5078573,71049000.0,13.99,
+SD,SandRidge Energy Inc.,0.73,5082427,68562000.0,13.49,Add 0.54%
+ECHO,EchoStar Corp.,0.47,500000,44705000.0,89.41,Reduce 64.40%
+BLCO,Bausch + Lomb Corp,0.43,2378100,40428000.0,17.0,Reduce 32.05%

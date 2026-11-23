@@ -1,0 +1,86 @@
+ticker,issuer,portfolio_pct,shares,value,reported_price,activity
+MSFT,Microsoft Corp.,8.36,519677,266542000.0,512.9,Reduce 29.50%
+GOOGL,Alphabet Inc.,7.02,650109,223690000.0,344.08,Reduce 18.44%
+AMZN,Amazon.com Inc.,6.67,852705,212451000.0,249.15,Reduce 19.11%
+AAPL,Apple Inc.,6.01,575644,191701000.0,333.02,Reduce 33.14%
+NVDA,NVIDIA Corp.,4.94,689004,157355000.0,228.38,Reduce 42.46%
+MA,Mastercard Inc.,4.49,259457,143083000.0,551.47,Reduce 25.38%
+LLY,Eli Lilly & Co.,4.0,110304,127631000.0,1157.08,Reduce 28.25%
+MRSH,Marsh,3.94,735279,125534000.0,170.73,Reduce 25.35%
+WM,Waste Management Inc.,3.85,601243,122605000.0,203.92,Reduce 4.72%
+AVGO,Broadcom Inc.,3.7,335595,117858000.0,351.19,Reduce 14.41%
+MSI,Motorola Solutions Inc.,3.34,238800,106498000.0,445.97,Reduce 14.32%
+SHW,Sherwin-Williams,3.21,316460,102302000.0,323.27,Reduce 41.29%
+KLAC,KLA Corp.,3.13,511795,99764000.0,194.93,Reduce 35.25%
+SYK,Stryker Corp.,3.05,353545,97363000.0,275.39,Reduce 40.04%
+APH,Amphenol Corp.,2.77,1047486,88303000.0,84.3,Reduce 14.79%
+VEEV,Veeva Systems Inc.,2.77,309308,88292000.0,285.45,Reduce 31.19%
+PG,Procter & Gamble,2.55,559036,81217000.0,145.28,Reduce 35.03%
+CDNS,Cadence Design Systems,2.51,241846,79854000.0,330.19,Reduce 21.62%
+ABT,Abbott Labs,2.38,766953,75798000.0,98.83,Reduce 13.36%
+TJX,TJX Companies Inc.,2.38,574450,76005000.0,132.31,Add 14.16%
+CTAS,Cintas Corp.,2.21,361619,70537000.0,195.06,Add 8.39%
+IDXX,IDEXX Laboratories,1.81,110619,57764000.0,522.19,Add 4.64%
+BR,Broadridge Financial Solutions,1.55,306787,49423000.0,161.1,Reduce 19.29%
+VRSK,Verisk Analytics Inc.,1.46,276645,46435000.0,167.85,Reduce 27.03%
+EFX,Equifax Inc.,1.34,310884,42666000.0,137.24,Reduce 16.10%
+ISRG,Intuitive Surgical Inc.,1.27,99270,40366000.0,406.63,Buy
+AXP,American Express,1.04,109520,33305000.0,304.1,Buy
+CPRT,Copart Inc.,0.92,1072429,29256000.0,27.28,Reduce 13.77%
+ADP,Automatic Data Processing Inc.,0.63,77466,19991000.0,258.06,Reduce 6.09%
+WAT,Waters Corp.,0.52,37439,16450000.0,439.38,Reduce 2.92%
+ORCL,Oracle Corp.,0.49,113544,15590000.0,137.3,Reduce 4.10%
+ECL,Ecolab Inc.,0.48,55202,15157000.0,274.57,Reduce 5.53%
+EMR,Emerson Electric,0.34,70630,10955000.0,155.1,Reduce 4.15%
+CL,Colgate-Palmolive,0.3,113450,9680000.0,85.32,Reduce 1.54%
+PEP,PepsiCo Inc.,0.3,76486,9692000.0,126.72,Reduce 4.31%
+KO,Coca Cola Co.,0.29,108994,9382000.0,86.08,Reduce 2.39%
+ACN,Accenture,0.27,47750,8756000.0,183.37,Reduce 8.59%
+AON,Aon Plc,0.25,28611,7919000.0,276.78,Add 10.94%
+ADBE,Adobe Inc.,0.24,32045,7689000.0,239.94,Reduce 4.47%
+TSM,Taiwan Semiconductor S.A.,0.2,13806,6298000.0,456.18,Reduce 13.08%
+CTSH,Cognizant Technology Solutions,0.17,96467,5541000.0,57.44,Reduce 7.12%
+JGRW,Jensen Quality Growth ETF,0.15,176119,4845000.0,27.51,Reduce 67.68%
+MMM,3M Co.,0.14,27050,4440000.0,164.14,Reduce 2.06%
+EHC,Encompass Health Corp.,0.13,33970,4127000.0,121.49,Reduce 13.47%
+CCK,Crown Holdings,0.12,35663,3759000.0,105.4,Reduce 32.18%
+KR,Kroger Co.,0.12,63940,3748000.0,58.62,Add 2.48%
+LH,Labcorp Holdings Inc.,0.12,12930,3984000.0,308.12,Reduce 19.44%
+ROST,Ross Stores Inc.,0.12,16550,3863000.0,233.41,Reduce 1.91%
+MSCI,MSCI Inc.,0.11,6410,3453000.0,538.69,
+GWW,W.W. Grainger Inc.,0.1,2660,3314000.0,1245.86,Reduce 2.64%
+KEYS,Keysight Technologies Inc.,0.1,9120,3320000.0,364.04,Reduce 0.08%
+RTX,RTX Corp.,0.1,17586,3265000.0,185.66,
+TROW,T. Rowe Price Group,0.1,31950,3324000.0,104.04,
+CHD,Church & Dwight,0.09,31740,2991000.0,94.23,
+TSCO,Tractor Supply,0.09,89840,2811000.0,31.29,
+FFIV,F5 Networks,0.08,5550,2471000.0,445.23,Reduce 25.70%
+LEVI,Levi Strauss & Co.,0.08,129320,2548000.0,19.7,Add 0.94%
+META,Meta Platforms Inc.,0.08,3337,2420000.0,725.2,Reduce 96.95%
+ABBV,AbbVie Inc.,0.07,8240,2156000.0,261.65,Reduce 25.52%
+GNTX,Gentex Corp.,0.07,98900,2150000.0,21.74,Reduce 8.82%
+NKE,NIKE Inc.,0.07,64240,2274000.0,35.4,Reduce 9.96%
+CLX,Clorox Co.,0.06,23100,1871000.0,81.0,Reduce 51.68%
+JNJ,Johnson & Johnson,0.06,6780,1795000.0,264.75,Reduce 22.93%
+TTC,Toro Co.,0.06,21423,2066000.0,96.44,
+APD,Air Products & Chemicals,0.05,5460,1519000.0,278.21,Reduce 0.56%
+G,Genpact Ltd.,0.05,51255,1667000.0,32.52,Reduce 30.41%
+INTU,Intuit Inc.,0.05,6279,1731000.0,275.68,Reduce 16.57%
+NVMI,Nova Ltd,0.05,4100,1579000.0,385.12,Buy
+OMC,Omnicom Group,0.05,19854,1462000.0,73.64,Reduce 9.98%
+RACE,Ferrari NV,0.05,3822,1501000.0,392.73,Add 42.51%
+URI,United Rentals,0.05,1565,1566000.0,1000.64,Reduce 17.72%
+MCD,McDonald's Corp.,0.04,6179,1427000.0,230.94,Reduce 97.26%
+NDSN,Nordson Corp.,0.04,4360,1429000.0,327.75,
+DCI,Donaldson Co.,0.03,9500,827000.0,87.05,Reduce 29.58%
+DOX,Amdocs Ltd.,0.03,17420,996000.0,57.18,Reduce 19.58%
+MANH,Manhattan Associates,0.03,4060,807000.0,198.77,
+BAH,Booz Allen Hamilton Hldg Corp.,0.02,7180,498000.0,69.36,Reduce 43.60%
+BDX,Becton Dickinson,0.01,2040,365000.0,178.92,
+CPB,Campbell's Co.,0.01,11157,221000.0,19.81,Reduce 48.67%
+GIS,General Mills,0.01,10451,336000.0,32.15,Reduce 16.70%
+GPC,Genuine Parts,0.01,2674,336000.0,125.65,
+JQTY,Jensen Us Quality Index ETF,0.01,15680,395000.0,25.19,Buy
+LIN,Linde plc,0.01,540,256000.0,474.07,Reduce 58.14%
+TXN,Texas Instruments,0.01,1190,333000.0,279.83,Reduce 4.57%
+UNH,United Health Group Inc.,0.01,810,297000.0,366.67,Reduce 5.70%

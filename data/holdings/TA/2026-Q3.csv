@@ -1,0 +1,54 @@
+ticker,issuer,portfolio_pct,shares,value,reported_price,activity
+TDW,Tidewater Inc.,12.82,946412,76754000.0,81.1,Add 1.32%
+BCC,Boise Cascade Company,7.84,633082,46943000.0,74.15,Add 5.15%
+RHI,Robert Half International,7.2,1172730,43098000.0,36.75,Reduce 2.95%
+VAL,Valaris plc,6.84,521457,40945000.0,78.52,Add 1.00%
+HOG,Harley-Davidson,6.13,1500841,36666000.0,24.43,Add 1.35%
+HCC,Warrior Met Coal Inc.,4.19,284825,25085000.0,88.07,Reduce 0.20%
+SKY,Skyline Champion Corp.,2.96,206864,17728000.0,85.7,Add 105.68%
+FPH,Five Point Holdings LLC,2.91,3723568,17426000.0,4.68,Add 0.74%
+CBRE,CBRE Group,2.32,108320,13916000.0,128.47,Reduce 20.29%
+UHAL.B,U Haul Holding Co Non Voting,2.22,251808,13308000.0,52.85,Reduce 11.30%
+BN,Brookfield Corp.,2.2,361053,13164000.0,36.46,Reduce 8.58%
+PLD,Prologis Inc.,2.12,97916,12713000.0,129.84,Reduce 6.59%
+LEN.B,Lennar Corp. CL B,2.08,155295,12422000.0,79.99,Add 3.77%
+ECPG,Encore Capital Group Inc.,2.05,129717,12250000.0,94.44,
+PBF,PBF Energy Inc.,1.73,134622,10361000.0,76.96,Add 2.73%
+UMBF,UMB Financial Corp.,1.7,78245,10173000.0,130.01,
+PHM,PulteGroup Inc.,1.67,85926,9973000.0,116.06,Reduce 9.66%
+JLL,Jones Lang Lasalle Inc.,1.61,31577,9647000.0,305.51,Reduce 1.49%
+SUI,Sun Communities Inc.,1.47,79506,8808000.0,110.78,Reduce 13.06%
+BKD,Brookdale Senior Living Inc.,1.42,783728,8488000.0,10.83,Add 58.38%
+ICFI,ICF International Inc.,1.41,101675,8452000.0,83.13,Add 2.81%
+AMH,American Homes 4 Rent,1.31,258237,7848000.0,30.39,Reduce 1.46%
+QLYS,Qualys Inc.,1.27,40451,7572000.0,187.19,Add 3.40%
+FSV,Firstservice Corp,1.18,55272,7068000.0,127.88,Reduce 10.78%
+FNF,Fidelity National Financial Inc.,1.14,176997,6841000.0,38.65,Reduce 8.35%
+ALG,Alamo Group Inc.,1.13,43552,6741000.0,154.78,Add 3.05%
+PB,Prosperity Bancshares Inc.,1.13,102168,6765000.0,66.21,
+SUPN,OLD- Supernus Pharmaceuticals,1.13,157150,6764000.0,43.04,Add 2.90%
+BATRA,Atlanta Braves Holdings Inc. Series A,1.08,111880,6492000.0,58.03,
+ITIC,Investors Title Co.,1.07,22657,6410000.0,282.91,Add 3.48%
+CET,Central Securities Corp.,0.94,101812,5652000.0,55.51,
+OSG,Octave Specialty Group Inc.,0.93,1341879,5555000.0,4.14,
+SD,SandRidge Energy Inc.,0.91,403545,5444000.0,13.49,Add 14.46%
+MMS,MAXIMUS Inc.,0.89,100586,5350000.0,53.19,Add 35.77%
+WCC,WESCO International Inc.,0.89,14871,5347000.0,359.56,Reduce 12.33%
+FLG,Flagstar Financial Inc.,0.88,451177,5265000.0,11.67,Add 36.21%
+COLL,Collegium Pharmaceutical Inc.,0.81,222738,4860000.0,21.82,Add 21.95%
+CRAI,CRA International Inc.,0.78,28544,4685000.0,164.13,Add 37.11%
+FR,First Industrial Realty Trust Inc.,0.76,76274,4541000.0,59.54,Reduce 1.58%
+VGNT,Versigent Plc,0.76,101188,4547000.0,44.94,Buy
+KALU,Kaiser Aluminum Corp.,0.72,29848,4323000.0,144.83,
+LXU,LSB Industries Inc.,0.72,442646,4325000.0,9.77,Add 16.15%
+OCFC,OceanFirst Financial Corp.,0.71,257836,4262000.0,16.53,Add 4.53%
+ROG,Rogers Corp.,0.65,25404,3887000.0,153.01,Reduce 58.75%
+SBSI,Southside Bancshares Inc.,0.59,116879,3516000.0,30.08,
+HKHGF,Hongkong Land Holdings Ltd,0.56,416358,3352000.0,8.05,Reduce 24.34%
+WY,Weyerhaeuser Co.,0.47,147998,2819000.0,19.05,Reduce 8.70%
+HD,Home Depot,0.46,9664,2749000.0,284.46,Buy
+FRPH,FRP Holdings Inc.,0.37,107160,2230000.0,20.81,
+COMP,Compass Inc.,0.28,187469,1665000.0,8.88,
+MYRG,MYR Group Inc.,0.28,5798,1696000.0,292.51,Reduce 55.63%
+BATRK,Atlanta Braves Holdings Inc. Series C,0.23,26027,1378000.0,52.95,
+DHI,D.R. Horton,0.05,2227,304000.0,136.51,Reduce 96.78%

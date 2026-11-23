@@ -1,0 +1,8 @@
+ticker,issuer,portfolio_pct,shares,value,reported_price,activity
+BRK.B,Berkshire Hathaway CL B,33.66,97600,48560000.0,497.54,
+BRK.A,Berkshire Hathaway CL A,15.53,30,22410000.0,747000.0,
+MA,Mastercard Inc.,15.29,40000,22059000.0,551.48,
+AXP,American Express,13.7,65000,19767000.0,304.11,
+MCO,Moody's Corp.,8.5,27000,12262000.0,454.15,
+RACE,Ferrari NV,8.16,30000,11774000.0,392.47,
+DJCO,Daily Journal Corp.,5.15,11500,7432000.0,646.26,

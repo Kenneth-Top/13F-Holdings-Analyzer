@@ -1,0 +1,20 @@
+ticker,issuer,portfolio_pct,shares,value,reported_price,activity
+META,Meta Platforms Inc.,10.04,63801,46267000.0,725.18,Reduce 16.57%
+TSM,Taiwan Semiconductor S.A.,9.57,96645,44089000.0,456.2,Reduce 8.39%
+MSFT,Microsoft Corp.,9.12,81910,42012000.0,512.9,Reduce 8.50%
+GOOGL,Alphabet Inc.,8.7,116464,40073000.0,344.08,Reduce 8.47%
+AAPL,Apple Inc.,8.64,119494,39794000.0,333.02,Reduce 8.56%
+AMZN,Amazon.com Inc.,8.23,152234,37929000.0,249.15,Add 12.40%
+V,Visa Inc.,6.42,82347,29590000.0,359.33,Reduce 7.67%
+MSI,Motorola Solutions Inc.,5.81,60036,26774000.0,445.97,Reduce 8.54%
+CB,Chubb Limited,4.4,62262,20251000.0,325.25,Reduce 8.49%
+PGR,Progressive Corp.,4.37,97025,20114000.0,207.31,Reduce 8.69%
+BKNG,Booking Holdings Inc.,4.32,122067,19886000.0,162.91,Reduce 8.46%
+ODFL,Old Dominion Freight Line,3.81,100890,17539000.0,173.84,Reduce 8.52%
+URI,United Rentals,3.33,15320,15332000.0,1000.78,Reduce 8.44%
+ORLY,O'Reilly Automotive,2.93,158029,13497000.0,85.41,Reduce 8.47%
+EW,Edwards Lifesciences Corp.,2.83,151007,13035000.0,86.32,Reduce 8.60%
+TJX,TJX Companies Inc.,2.59,90105,11922000.0,132.31,Buy
+SPGI,S&P Global Inc.,2.45,28590,11278000.0,394.47,Reduce 8.77%
+TOL,Toll Brothers,2.41,82265,11085000.0,134.75,Reduce 9.16%
+IWF,iShares Russell 1000 Growth ETF,0.06,2162,271000.0,125.35,Buy
