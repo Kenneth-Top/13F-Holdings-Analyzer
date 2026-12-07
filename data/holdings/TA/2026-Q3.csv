@@ -2,7 +2,7 @@ ticker,issuer,portfolio_pct,shares,value,reported_price,activity
 TDW,Tidewater Inc.,12.82,946412,76754000.0,81.1,Add 1.32%
 BCC,Boise Cascade Company,7.84,633082,46943000.0,74.15,Add 5.15%
 RHI,Robert Half International,7.2,1172730,43098000.0,36.75,Reduce 2.95%
-VAL,Valaris plc,6.84,521457,40945000.0,78.52,Add 1.00%
+VAL,OLD- Valaris plc,6.84,521457,40945000.0,78.52,Add 1.00%
 HOG,Harley-Davidson,6.13,1500841,36666000.0,24.43,Add 1.35%
 HCC,Warrior Met Coal Inc.,4.19,284825,25085000.0,88.07,Reduce 0.20%
 SKY,Skyline Champion Corp.,2.96,206864,17728000.0,85.7,Add 105.68%
